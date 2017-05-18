@@ -1,6 +1,8 @@
 # Installing DSpectrumGUI
 
-## Instructions tested on Kali Rolling 2.0 - may be slightly different for other Operating Systems
+## Kali Rolling 2.0 (Debian Based OS) 
+
+This may be slightly different for other Operating Systems
 
 ```bash
 ## Installing RVM & Ruby 2.2.2
@@ -37,7 +39,9 @@ rails s -p 3001
 ```
 You can now open a browser and navigate to http://localhost:3001/
 
-# Default Credentials (and how to change them)
+---
+
+# Credentials 
 
 Username: user@example.com
 
@@ -55,8 +59,9 @@ u.full_name = "Earthling"
 u.save!
 ```
 
+---
 
-## Security Considerations
+# Security Considerations
 
 Despite being a security researcher, I have given zero thought to the security of this app. I will go over it from a security perspective later (then update this text), so keep that in mind.
 
