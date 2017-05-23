@@ -4,98 +4,103 @@
 
 This may be slightly different for other Operating Systems
 
-```bash
+
 ## Installing RVM & Ruby 2.2.2
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-\curl -sSL https://get.rvm.io | bash
-
-source /etc/profile.d/rvm.sh
-echo "source /etc/profile.d/rvm.sh" >> ~/.bashrc
-
-rvm install 2.2.2
+    gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+    \curl -sSL https://get.rvm.io | bash
+    
+    source /etc/profile.d/rvm.sh
+    echo "source /etc/profile.d/rvm.sh" >> ~/.bashrc
+    
+    rvm install 2.2.2
 
 
 ## Installing LiquidDSP (needed by Inspectrum)
-git clone https://github.com/jgaeddert/liquid-dsp
-./bootstrap.sh     # <- only if you cloned the Git repo
-./configure
-make
-sudo make install
-cd ../../
+    git clone https://github.com/jgaeddert/liquid-dsp
+    ./bootstrap.sh     # <- only if you cloned the Git repo
+    ./configure
+    make
+    sudo make install
+    cd ../../
 
 ## Installing Inspectrum (instructions from: https://github.com/miek/inspectrum/wiki/Build)
 
-git clone https://github.com/miek/inspectrum.git
-cd inspectrum
-sudo apt-get install qt5-default libfftw3-dev cmake pkg-config
-mkdir build
-cd build
-cmake ..
-make
-sudo make install
-cd ../../
+    git clone https://github.com/miek/inspectrum.git
+    cd inspectrum
+    sudo apt-get install qt5-default libfftw3-dev cmake pkg-config
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
+    cd ../../
 
 ## Installing DSpectrumGUI (this app)
 
-git clone https://github.com/tresacton/dspectrumgui.git
-cd dspectrumgui
-rvm use 2.2.2
-bundle
-rake db:setup && rake db:migrate && rake db:seed
-'''
+    git clone https://github.com/tresacton/dspectrumgui.git
+    cd dspectrumgui
+    rvm use 2.2.2
+    bundle
+    rake db:setup && rake db:migrate && rake db:seed
+
+
+---
 
 ## MAC OSX
 
 This assumes you have cmake (probably need xcode to be installed)
 
-```bash
 ## Installing RVM & Ruby 2.2.2
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-\curl -sSL https://get.rvm.io | bash
-
-rvm install 2.2.2
+    gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+    \curl -sSL https://get.rvm.io | bash
+    
+    rvm install 2.2.2
 
 
 
 
 ## Installing Inspectrum (instructions from: https://github.com/miek/inspectrum/wiki/Build)
 
-git clone https://github.com/miek/inspectrum.git
-cd inspectrum
 
-### Macports (probably slightly easier than the homebrew option)
-sudo port install qt5 fftw-3-single cmake pkgconfig liquid-dsp
-mkdir build
-cd build
-cmake ..
-make
-sudo make install
-cd ../../
+### Using Macports (probably slightly easier than the homebrew option)
 
-### Homebrew 
+    git clone https://github.com/miek/inspectrum.git
+    cd inspectrum
+    sudo port install qt5 fftw-3-single cmake pkgconfig liquid-dsp
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
+    cd ../../
 
-brew install qt5 fftw cmake pkg-config liquid-dsp
-mkdir build
-cd build
-CMAKE_PREFIX_PATH=$(brew --prefix qt5)/lib/cmake cmake .. -DCMAKE_CXX_FLAGS:STRING=-I/usr/local/opt/qt5/include ..
-make install
-cd ../../
+### Using Homebrew 
+
+    git clone https://github.com/miek/inspectrum.git
+    cd inspectrum
+    brew install qt5 fftw cmake pkg-config liquid-dsp
+    mkdir build
+    cd build
+    CMAKE_PREFIX_PATH=$(brew --prefix qt5)/lib/cmake cmake .. -DCMAKE_CXX_FLAGS:STRING=-I/usr/local/opt/qt5/include ..
+    make install
+    cd ../../
 
 
 ## Installing DSpectrumGUI (this app)
 
-git clone https://github.com/tresacton/dspectrumgui.git
-cd dspectrumgui
-rvm use 2.2.2
-bundle
-rake db:setup && rake db:migrate && rake db:seed
-#############
+    git clone https://github.com/tresacton/dspectrumgui.git
+    cd dspectrumgui
+    rvm use 2.2.2
+    bundle
+    rake db:setup && rake db:migrate && rake db:seed
 
-## Launcing DSpectrumGUI
+---
 
-rails s -p 3001
+## Launching DSpectrumGUI
 
-```
+    rails s -p 3001
+
+
 You can now open a browser and navigate to http://localhost:3001/
 
 ---
