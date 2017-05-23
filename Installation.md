@@ -43,6 +43,53 @@ rvm use 2.2.2
 bundle
 rake db:setup && rake db:migrate && rake db:seed
 
+## MAC OSX
+
+This assumes you have cmake (probably need xcode to be installed)
+
+```bash
+## Installing RVM & Ruby 2.2.2
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+\curl -sSL https://get.rvm.io | bash
+
+rvm install 2.2.2
+
+
+
+
+## Installing Inspectrum (instructions from: https://github.com/miek/inspectrum/wiki/Build)
+
+git clone https://github.com/miek/inspectrum.git
+cd inspectrum
+
+### Macports (probably slightly easier than the homebrew option)
+sudo port install qt5 fftw-3-single cmake pkgconfig liquid-dsp
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+cd ../../
+
+### Homebrew 
+
+brew install qt5 fftw cmake pkg-config liquid-dsp
+mkdir build
+cd build
+CMAKE_PREFIX_PATH=$(brew --prefix qt5)/lib/cmake cmake .. -DCMAKE_CXX_FLAGS:STRING=-I/usr/local/opt/qt5/include ..
+make install
+cd ../../
+
+
+## Installing DSpectrumGUI (this app)
+
+git clone https://github.com/tresacton/dspectrumgui.git
+cd dspectrumgui
+rvm use 2.2.2
+bundle
+rake db:setup && rake db:migrate && rake db:seed
+#############
+
 ## Launcing DSpectrumGUI
 
 rails s -p 3001
