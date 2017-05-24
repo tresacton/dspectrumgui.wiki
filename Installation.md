@@ -64,7 +64,7 @@ This assumes you have cmake (probably need xcode to be installed)
 ## Installing Inspectrum (instructions from: https://github.com/miek/inspectrum/wiki/Build)
 
 
-### Using Macports (probably slightly easier than the homebrew option)
+### Using Macports (this is easier than homebrew where liquid-dsp and cmake paths are concerned)
 
     git clone https://github.com/miek/inspectrum.git
     cd inspectrum
