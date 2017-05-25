@@ -1,5 +1,3 @@
-# Installing DSpectrumGUI
-
 ## Kali Rolling 2.0 (Debian Based OS) 
 
 This may be slightly different for other Operating Systems
