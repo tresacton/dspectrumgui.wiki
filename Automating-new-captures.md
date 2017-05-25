@@ -1,5 +1,3 @@
-# Automating new captures
-
 ## Preparation
 This was designed with RFCat in mind, however, it can be used with anything that you externally configure to dump the resulting binary to file. Note that this should be the binary in its state prior to demodulation and decoding. For example, if the signal is PWM 66/33 then DSpectrumGUI expects: 
 * **This:** 100110100110
