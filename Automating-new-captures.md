@@ -20,7 +20,7 @@ Open a terminal, navigate to the root folder of the application, and type:
 This will open up a rails console shell. Now type:
 
     # Cons.live_capture_seed_file <deivce id> <unit id> <name of capture>
-    Cons.live_capture_seed_file 12 27 unlock
+    Cons.live_capture_seed_file 12 27 "unlock"
 
 The application will associate each new capture with the unit and device supplied. The name will automatically increment using the supplied name parameter as a prefix, e.g. unlock_1, unlock_2.
 
