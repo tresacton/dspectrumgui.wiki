@@ -39,7 +39,6 @@ This may be slightly different for other Operating Systems
 
     git clone https://github.com/tresacton/dspectrumgui.git
     cd dspectrumgui
-    rvm use 2.2.2
     gem install bundler
     bundle config build.nokogiri --use-system-libraries
     bundle
