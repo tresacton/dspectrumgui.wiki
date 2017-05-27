@@ -8,7 +8,6 @@ Open a terminal and cd to the DSpectrumGUI folder. Then run the following comman
 git fetch
 git checkout master
 git pull origin master
-rvm use 2.2.2
 rake db:migrate
 rake db:seed
 ```
