@@ -7,4 +7,4 @@
 #### Usage
 * [Automating New Captures](https://github.com/tresacton/dspectrumgui/wiki/Automating-new-captures)
 #### Contribution
-* [Guidelines](https://github.com/tresacton/dspectrumgui/wiki)
+* [Guidelines](https://github.com/tresacton/dspectrumgui/blob/master/.github/CONTRIBUTING.md)
