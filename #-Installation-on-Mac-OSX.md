@@ -42,7 +42,6 @@ This assumes you have cmake (probably need xcode to be installed)
 
     git clone https://github.com/tresacton/dspectrumgui.git
     cd dspectrumgui
-    rvm use 2.2.2
     gem install bundler
     bundle config build.nokogiri --use-system-libraries
     bundle
