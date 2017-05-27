@@ -1,3 +1,10 @@
-* <https://github.com/tresacton/dspectrumgui/wik>
-* <https://github.com/tresacton/dspectrumgui/wik>
-* <https://github.com/tresacton/dspectrumgui/wik>
+##### Installation
+*  [Install on Linux](https://github.com/tresacton/dspectrumgui/wiki/%23-Installation-on-Linux-(Tested-on-Kali---a-Debian-based-OS))
+*  [Install on Mac](https://github.com/tresacton/dspectrumgui/wiki/%23-Installation-on-Mac-OSX)
+##### Maintenance
+* [Updating](https://github.com/tresacton/dspectrumgui/wiki)
+* [Security & Creds](https://github.com/tresacton/dspectrumgui/wiki/Security-Considerations)
+#### Usage
+* [Automating New Captures](https://github.com/tresacton/dspectrumgui/wiki/Automating-new-captures)
+#### Contribution
+* [Guidelines](https://github.com/tresacton/dspectrumgui/wiki)
