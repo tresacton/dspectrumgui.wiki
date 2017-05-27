@@ -6,8 +6,16 @@ Don't expose the app to the internet.
 
 Don't keep the server running while you're not using it (i.e. do a [ctrl][c] in the window where you ran the "rails s -p xxxx" command).
 
+---
+## Default Credentials
 
-## To change the credentials (recommended!):
+Username: user@example.com
+
+Password: password
+
+---
+
+## Changing credentials (recommended!):
 
 ```bash
 cd dspectrumgui
