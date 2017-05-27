@@ -5,21 +5,23 @@ This may be slightly different for other Operating Systems
 
 ## Installing RVM & Ruby 2.2.2
     gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+    
     \curl -sSL https://get.rvm.io | bash
     
     source /etc/profile.d/rvm.sh
     echo "source /etc/profile.d/rvm.sh" >> ~/.bashrc
-    
+    sudo apt-get install dirmgr # needed in latest Kali for some reason
     rvm install 2.2.2
 
 
 ## Installing LiquidDSP (needed by Inspectrum)
     git clone https://github.com/jgaeddert/liquid-dsp
+    cd liquid-dsp
     ./bootstrap.sh     # <- only if you cloned the Git repo
     ./configure
     make
     sudo make install
-    cd ../../
+    cd ../
 
 ## Installing Inspectrum (instructions from: https://github.com/miek/inspectrum/wiki/Build)
 
@@ -41,6 +43,7 @@ This may be slightly different for other Operating Systems
     gem install bundler
     bundle config build.nokogiri --use-system-libraries
     bundle
+    # there's a chance you'll have to run "gem install nokogiri -v 'x.x.x.x' " if bundler fails to do it for you
     rake db:setup && rake db:migrate && rake db:seed
 
 
@@ -62,7 +65,7 @@ This assumes you have cmake (probably need xcode to be installed)
 ## Installing Inspectrum (instructions from: https://github.com/miek/inspectrum/wiki/Build)
 
 
-### Using Macports (this is easier than homebrew where liquid-dsp and cmake paths are concerned)
+### Using Macports (homebrew is possible, but this is significantly easier because of cmake paths etc)
 
     git clone https://github.com/miek/inspectrum.git
     cd inspectrum
@@ -74,7 +77,7 @@ This assumes you have cmake (probably need xcode to be installed)
     sudo make install
     cd ../../
 
-### Using Homebrew 
+### Using Homebrew (not recommended for beginners - go the Macports route instead)
 
     git clone https://github.com/miek/inspectrum.git
     cd inspectrum
