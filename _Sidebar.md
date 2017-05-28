@@ -5,7 +5,7 @@
 * [Updating](https://github.com/tresacton/dspectrumgui/wiki/Updating)
 * [Security & Creds](https://github.com/tresacton/dspectrumgui/wiki/Security-Considerations)
 #### Usage
-* [Basic Usage Guide](https://github.com/tresacton/dspectrumgui/raw/master/public/DSpectrumGUI%20%E2%80%93%20Reverse%20Engineering%20Guide.pdf) 
+* [Basic Usage Guide (PDF)](https://github.com/tresacton/dspectrumgui/raw/master/public/DSpectrumGUI%20%E2%80%93%20Reverse%20Engineering%20Guide.pdf) 
 * [Automating New Captures](https://github.com/tresacton/dspectrumgui/wiki/Automating-new-captures)
 #### Contribution
 * [Dev Guidelines](https://github.com/tresacton/dspectrumgui/blob/master/.github/CONTRIBUTING.md)
