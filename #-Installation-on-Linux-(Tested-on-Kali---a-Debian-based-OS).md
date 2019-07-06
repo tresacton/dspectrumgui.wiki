@@ -11,7 +11,7 @@ This may be slightly different for other Operating Systems
     source /etc/profile.d/rvm.sh
     echo "source /etc/profile.d/rvm.sh" >> ~/.bashrc
     sudo apt-get install dirmgr # needed in latest Kali for some reason
-    rvm install 2.2.8
+    rvm install 2.5.5
 
 
 ## Installing LiquidDSP (needed by Inspectrum)
